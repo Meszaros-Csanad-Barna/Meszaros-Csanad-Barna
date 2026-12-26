@@ -9,7 +9,7 @@
 
 I'm a student at Budapest University of Technology and Economics (BME), interested in software development and game development.
 
-I enjoy building personal projects, learning new technologies and actually understanding how softwares work.
+I enjoy building personal projects, learning new technologies and actually understanding how software work.
 
 ## Languages & Technologies
 
