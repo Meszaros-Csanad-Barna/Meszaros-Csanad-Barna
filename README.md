@@ -5,8 +5,6 @@
   University Student | Software Development | Game Development
 </p>
 
----
-
 ## About Me
 
 I'm a student at Budapest University of Technology and Economics (BME), interested in software development and game development.
